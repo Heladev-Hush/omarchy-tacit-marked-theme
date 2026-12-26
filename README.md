@@ -1,19 +1,67 @@
 # Tacit Marked
 
-Copia de respaldo del tema **Tacit Marked** para [Omarchy](https://omarchy.org/): paleta oscura dorada sobre negro (`colors.toml`) y sus fondos de pantalla en `backgrounds/`.
+> Un tema oscuro para [Omarchy](https://omarchy.org/): **dorado envejecido sobre carbón y negro puro**, con un splash de arranque en negro absoluto y logo dorado.
 
-## Restaurar
+![Vista previa de Tacit Marked en Omarchy](preview.png)
+
+*Vista previa ilustrativa compuesta con el wallpaper y los colores reales del tema.*
+
+## Paleta
+
+`mode = "dark"` · acento `#d4a84a` · texto `#e6dcc6` · fondo `#0f0f0d`
+
+![Paleta completa de Tacit Marked](palette.png)
+
+| Rol | Hex | Uso |
+| --- | --- | --- |
+| `accent` | `#d4a84a` | Acentos, selección activa y elementos destacados |
+| `foreground` | `#e6dcc6` | Texto principal (crema cálido) |
+| `background` | `#0f0f0d` | Fondo de ventanas y terminal |
+| `dark_background` | `#0a0a08` | Barras y superficies secundarias |
+| `lighter_background` | `#1a1916` | Superficies elevadas |
+| `selection` | `#2a2418` | Selección de texto |
+| `muted` | `#3a3428` | Bordes y elementos discretos |
+| `splash_background` | `#000000` | Negro absoluto en login/boot |
+
+Los 29 colores completos (incluyendo la familia `bright_*` y los del splash) están en [`colors.toml`](colors.toml).
+
+## Fondos de pantalla
+
+Tres fondos incluidos en `backgrounds/`, listos para cycling con `omarchy theme bg next`:
+
+| [`1-tacit-marked.jpg`](backgrounds/1-tacit-marked.jpg) | [`2-vqzdd8.jpg`](backgrounds/2-vqzdd8.jpg) | [`3-nmogly.jpg`](backgrounds/3-nmogly.jpg) |
+| :---: | :---: | :---: |
+| <img src="backgrounds/1-tacit-marked.jpg" width="280" alt="Fondo 1"> | <img src="backgrounds/2-vqzdd8.jpg" width="280" alt="Fondo 2"> | <img src="backgrounds/3-nmogly.jpg" width="280" alt="Fondo 3"> |
+
+## Instalar
 
 ```bash
 omarchy theme install https://github.com/Heladev-Hush/tacit-marked.git
 ```
 
-Esto clona el repo en `~/.config/omarchy/themes/tacit-marked` (reemplazando la carpeta si ya existe) y aplica el tema.
+Esto clona el repo en `~/.config/omarchy/themes/tacit-marked` (reemplazando esa carpeta si ya existe) y aplica el tema.
 
-Para restaurar solo los archivos sin reemplazar el directorio:
+### Restaurar sin borrar el directorio actual
 
 ```bash
 mkdir -p ~/.config/omarchy/themes/tacit-marked
 curl -L https://github.com/Heladev-Hush/tacit-marked/archive/refs/heads/main.tar.gz \
   | tar -xz --strip-components=1 -C ~/.config/omarchy/themes/tacit-marked
+omarchy theme set tacit-marked
+```
+
+## Personalizar
+
+- Edita [`colors.toml`](colors.toml) y vuelve a aplicar con `omarchy theme set tacit-marked`; Omarchy regenera los archivos de cada app a partir de la paleta.
+- Añade más fondos en `~/.config/omarchy/backgrounds/tacit-marked/` (no se mezclan con los del repo, se suman).
+
+## Estructura
+
+```text
+.
+├── README.md              # Presentación e instrucciones
+├── colors.toml            # Paleta completa (base, bright_*, splash_*)
+├── backgrounds/           # 3 fondos de pantalla
+├── preview.png            # Vista previa del tema
+└── palette.png            # Gráfico de la paleta
 ```
