@@ -27,7 +27,7 @@ Los 29 colores completos (incluyendo la familia `bright_*` y los del splash) est
 
 ## Fondos de pantalla
 
-Tres fondos incluidos en `backgrounds/`, listos para cycling con `omarchy theme bg next`:
+Tres fondos incluidos en `backgrounds/`, generados con IA por el autor y listos para cycling con `omarchy theme bg next`:
 
 | [`1-tacit-marked.jpg`](backgrounds/1-tacit-marked.jpg) | [`2-vqzdd8.jpg`](backgrounds/2-vqzdd8.jpg) | [`3-nmogly.jpg`](backgrounds/3-nmogly.jpg) |
 | :---: | :---: | :---: |
@@ -36,7 +36,7 @@ Tres fondos incluidos en `backgrounds/`, listos para cycling con `omarchy theme 
 ## Instalar
 
 ```bash
-omarchy theme install https://github.com/Heladev-Hush/tacit-marked.git
+omarchy theme install https://github.com/Heladev-Hush/omarchy-tacit-marked-theme.git
 ```
 
 Esto clona el repo en `~/.config/omarchy/themes/tacit-marked` (reemplazando esa carpeta si ya existe) y aplica el tema.
@@ -45,7 +45,7 @@ Esto clona el repo en `~/.config/omarchy/themes/tacit-marked` (reemplazando esa 
 
 ```bash
 mkdir -p ~/.config/omarchy/themes/tacit-marked
-curl -L https://github.com/Heladev-Hush/tacit-marked/archive/refs/heads/main.tar.gz \
+curl -L https://github.com/Heladev-Hush/omarchy-tacit-marked-theme/archive/refs/heads/main.tar.gz \
   | tar -xz --strip-components=1 -C ~/.config/omarchy/themes/tacit-marked
 omarchy theme set tacit-marked
 ```
@@ -60,8 +60,14 @@ omarchy theme set tacit-marked
 ```text
 .
 ├── README.md              # Presentación e instrucciones
+├── LICENSE                # Licencia MIT
 ├── colors.toml            # Paleta completa (base, bright_*, splash_*)
-├── backgrounds/           # 3 fondos de pantalla
+├── backgrounds/           # 3 fondos de pantalla generados con IA
 ├── preview.png            # Vista previa del tema
 └── palette.png            # Gráfico de la paleta
 ```
+
+## Licencia
+
+[MIT](LICENSE) — incluye la paleta, los fondos y las imágenes de vista previa.
+Omarchy instala este repo como `tacit-marked` automáticamente (el prefijo `omarchy-` y el sufijo `-theme` se eliminan al clonarlo).
