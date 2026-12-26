@@ -1,0 +1,37 @@
+mode = "dark"
+
+accent = "#d4a84a"
+selection = "#2a2418"
+muted = "#3a3428"
+
+# Login/boot splash (Quickshell greeter): pure black + gold logo
+splash_background = "#000000"
+splash_foreground = "#e6dcc6"
+splash_accent = "#d4a84a"
+splash_error = "#c86a5a"
+
+background = "#0f0f0d"
+dark_background = "#0a0a08"
+darker_background = "#050504"
+lighter_background = "#1a1916"
+
+foreground = "#e6dcc6"
+dark_foreground = "#8a8272"
+light_foreground = "#cfc4aa"
+bright_foreground = "#f5ecd8"
+
+red = "#c86a5a"
+yellow = "#d4a84a"
+orange = "#d08a4a"
+green = "#9aa86a"
+cyan = "#b8a87a"
+blue = "#8a9ab0"
+magenta = "#b08a8a"
+brown = "#6a5638"
+
+bright_red = "#e07a68"
+bright_yellow = "#e8c060"
+bright_green = "#b4c47a"
+bright_cyan = "#d6c89a"
+bright_blue = "#a4b4c8"
+bright_magenta = "#c8a0a0"
