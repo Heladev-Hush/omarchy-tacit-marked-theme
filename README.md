@@ -4,7 +4,7 @@
 
 ![Vista previa de Tacit Marked en Omarchy](preview.png)
 
-*Captura real del escritorio con Tacit Marked aplicado: barra flotante, dock y fondo `1-tacit-marked.jpg`.*
+*Captura real del escritorio con Tacit Marked aplicado: `fastfetch` en la terminal, barra flotante, dock y fondo `1-tacit-marked.jpg`.*
 
 ## Paleta
 
