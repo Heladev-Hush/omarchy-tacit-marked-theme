@@ -4,7 +4,7 @@
 
 ![Vista previa de Tacit Marked en Omarchy](preview.png)
 
-*Vista previa ilustrativa compuesta con el wallpaper y los colores reales del tema.*
+*Captura real del escritorio con Tacit Marked aplicado: barra flotante, dock y fondo `1-tacit-marked.jpg`.*
 
 ## Paleta
 
